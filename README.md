@@ -36,5 +36,6 @@
 
 ---
 
-### 📊 My GitHub Stats
-![Radhika's GitHub stats](https://vercel.app)
+### 📊 My GitHub Activity
+- 🔍 **Explore my repositories & contributions:** [View GitHub Profile](https://github.com)
+
